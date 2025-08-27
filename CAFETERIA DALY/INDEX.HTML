@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+  <title>Ejemplo con CSS externo</title>
+  <!-- Enlazamos el archivo de estilos -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>CAFETERIA DALY</h1>
+    <nav><nav class="navbar">
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <ul class="menu" id="menu">
+      <ul>
+        <img src="CAFE DALY.jpg"></img>
+        <li><a href="#">inicio</a></li>
+        <li><a href="#">cafeteria daly</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </nav>
+    <main>
+    <section id="cafeteria daly">
+      <h2>cafeteria daly</h2>
+      <p> cafeteria daly somos una cafeteria donde bucamos el bienestar de nuestros cliente, donde les brindamos espacios acogedores y productos de calidad.</p>
+    </section>
+
+    <section id="sobre el proyecto ">
+      <h2>Proyectos</h2>
+      <p>.La idea de Cafetería Daly nació del deseo de crear un lugar donde las personas pudieran desconectarse del ritmo acelerado del día a día y disfrutar de un buen café en un ambiente acogedor.</p>
+    .</p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>Si quieres comunicarte con nuestra cafeteria daly, puedes escribirnos a <a href="mailto:correo@ejemplo.com">cafeteriadaly@gmail.com</a>.</p>
+    </section>
+  </main>
+  </header>
+
+  <main>
+    <section>
+      <h2>¿como nos identificamos?</h2>
+      <p>En Cafetería Daly nos identificamos como un espacio donde el café de calidad, el trato cercano y la calidez del ambiente se unen para crear experiencias auténticas.</p>
+    </section>
+
+    <section>
+      <h2>¿que es caeteria daly?</h2>
+      <p>Cafetería Daly es un espacio creado para disfrutar del buen café, la comida casera y los momentos tranquilos. Es una cafetería pensada para quienes valoran la calidad, el ambiente cálido y la atención personalizada.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Mi  pagina cafeteria daly</p>
+  </footer>
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('menu');
+
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>+
